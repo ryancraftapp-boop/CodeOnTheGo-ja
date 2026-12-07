@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="pref_use_simple_local_prompt">簡易プロンプトを使用</string>
+    <string name="msg_strings_injection_failed">生成された文字列リソースを更新できませんでした。</string>
+    <string name="msg_strings_injection_file_not_found">プロジェクトの文字列リソースファイルが見つかりません。</string>
+    <string name="msg_strings_injection_parser_unsupported">このデバイスは、生成された文字列リソースの更新に必要なXMLパーサー設定に対応していません。</string>
+    <string name="msg_strings_injection_invalid_xml">生成された文字列リソースが正しいXMLではありません。</string>
+    <string name="msg_floating_window_open_failed">「%1$s」をフローティングウィンドウで開けませんでした。</string>
+</resources>
