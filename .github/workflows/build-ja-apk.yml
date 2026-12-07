@@ -54,9 +54,9 @@ jobs:
           }
           JSON
 
-      - name: Build V8 side-loaded assets
+      - name: Download debug assets and build V8 side-loaded ZIP
         run: |
-          flox activate -d flox/base -- ./gradlew :app:assembleV8Assets --no-daemon --max-workers=2 "-Dorg.gradle.jvmargs=-Xmx6g -Dkotlin.daemon.jvm.options=-Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED"
+          flox activate -d flox/base -- ./gradlew :app:assetsDownloadDebug :app:assembleV8Assets -PassetsSkip=assets/android-sdk-armeabi-v7a.zip,assets/bootstrap-armeabi-v7a.zip --no-daemon --max-workers=2 "-Dorg.gradle.jvmargs=-Xmx6g -Dkotlin.daemon.jvm.options=-Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED"
 
       - name: Upload assets
         uses: actions/upload-artifact@v4
