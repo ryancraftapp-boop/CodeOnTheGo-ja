@@ -64,6 +64,8 @@ jacoco {
 buildscript {
 	dependencies {
 		// Must stay first: pins a D8/R8 that understands the Kotlin metadata version (ADFA-6822).
+		// Keeps Android Gradle Plugin signing compatible with SonarQube's Bouncy Castle version.
+		classpath("org.bouncycastle:bcutil-jdk18on:1.79")
 		classpath(libs.android.r8)
 		classpath(libs.kotlin.gradle.plugin)
 		classpath(libs.nav.safe.args.gradle.plugin)
