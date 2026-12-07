@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="bootstrap_installer_body">ブートストラップパッケージをインストール中…</string>
+    <string name="bootstrap_error_title">ブートストラップをインストールできません</string>
+    <string name="bootstrap_error_body">Code on the Goはブートストラップパッケージをインストールできませんでした。</string>
+    <string name="bootstrap_error_abort">中止</string>
+    <string name="bootstrap_error_try_again">再試行</string>
+    <string name="bootstrap_error_not_primary_user_message">Code on the Goはメインユーザーでのみ実行できます。
+ブートストラップバイナリの$PREFIXパスは固定されているため、次の場所以外にはインストールできません：
+%1$s。</string>
+    <string name="bootstrap_error_installed_on_portable_sd">Code on the Goは外部または取り外し可能なSDカードにはインストールできません。
+ブートストラップバイナリの$PREFIXパスは固定されているため、次の場所以外にはインストールできません：
+%1$s。</string>
+    <string name="action_new_session">新しいセッション</string>
+    <string name="action_new_session_failsafe">セーフモード</string>
+    <string name="title_max_terminals_reached">ターミナル数の上限に達しました</string>
+    <string name="msg_max_terminals_reached">新しいセッションを作成するには、既存のセッションを閉じてください。</string>
+    <string name="title_rename_session">セッション名を設定</string>
+    <string name="action_rename_session_confirm">設定</string>
+    <string name="title_create_named_session">名前付きセッションを作成</string>
+    <string name="action_create_named_session_confirm">作成</string>
+    <string name="action_toggle_soft_keyboard">キーボード</string>
+    <string name="msg_enabling_terminal_toolbar">ターミナルツールバーを有効化中</string>
+    <string name="msg_disabling_terminal_toolbar">ターミナルツールバーを無効化中</string>
+    <string name="action_select_url">URLを選択</string>
+    <string name="title_select_url_dialog">URLをタップしてコピー、長押しして開く</string>
+    <string name="title_select_url_none_found">ターミナルにURLがありません。</string>
+    <string name="msg_select_url_copied_to_clipboard">URLをクリップボードにコピーしました</string>
+    <string name="action_share_transcript">ログを共有</string>
+    <string name="title_share_transcript">ターミナルのログ</string>
+    <string name="title_share_transcript_with">ログの共有先：</string>
+    <string name="action_share_selected_text">選択したテキストを共有</string>
+    <string name="title_share_selected_text">ターミナルのテキスト</string>
+    <string name="title_share_selected_text_with">選択したテキストの共有先：</string>
+    <string name="action_autofill_password">パスワードを自動入力</string>
+    <string name="action_reset_terminal">リセット</string>
+    <string name="msg_terminal_reset">ターミナルをリセットしました</string>
+    <string name="action_kill_process">プロセスを終了（%d）</string>
+    <string name="title_confirm_kill_process">このセッションを終了しますか？</string>
+    <string name="action_toggle_keep_screen_on">画面をオンに保つ</string>
+    <string name="action_open_help">ヘルプ</string>
+    <string name="action_open_settings">設定</string>
+    <string name="action_report_issue">問題を報告</string>
+    <string name="msg_generating_report">レポートを作成中</string>
+    <string name="msg_add_termux_debug_info">Termuxのデバッグ情報をレポートに追加しますか？</string>
+    <string name="notification_action_wake_lock">スリープを抑止</string>
+    <string name="notification_action_wake_unlock">スリープ抑止を解除</string>
+    <string name="title_file_received">~/downloads/にファイルを保存</string>
+    <string name="action_file_received_edit">編集</string>
+    <string name="action_file_received_open_directory">フォルダを開く</string>
+    <string name="termux_preferences_summary">ターミナルエミュレータの設定</string>
+    <string name="termux_debugging_preferences_title">デバッグ</string>
+    <string name="termux_debugging_preferences_summary">デバッグの設定</string>
+    <string name="termux_logging_header">ログ</string>
+    <string name="termux_log_level_title">ログレベル</string>
+    <string name="termux_terminal_view_key_logging_enabled_title">ターミナルキーのログ記録</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">ターミナルキーのログは記録されません（デフォルト）。</string>
+    <string name="termux_terminal_view_key_logging_enabled_on">Logcatにターミナルキーを記録します。ログが大量になり、性能に影響する場合があるため、通常は無効にしてください。</string>
+    <string name="termux_crash_report_notifications_enabled_title">クラッシュレポートの通知</string>
+    <string name="termux_crash_report_notifications_enabled_off">クラッシュレポートの通知を無効にします。</string>
+    <string name="termux_crash_report_notifications_enabled_on">クラッシュレポートの通知を表示します（デフォルト）。</string>
+    <string name="termux_terminal_io_preferences_title">ターミナル入出力</string>
+    <string name="termux_terminal_io_preferences_summary">ターミナル入出力の設定</string>
+    <string name="termux_keyboard_header">キーボード</string>
+    <string name="termux_soft_keyboard_enabled_title">ソフトウェアキーボード</string>
+    <string name="termux_soft_keyboard_enabled_off">ソフトウェアキーボードを無効にします。</string>
+    <string name="termux_soft_keyboard_enabled_on">ソフトウェアキーボードを有効にします（デフォルト）。</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_title">ハードウェアキーボードがない場合のみ表示</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">ハードウェアキーボード接続中もソフトウェアキーボードを表示します（デフォルト）。</string>
+    <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">ハードウェアキーボードが接続されていない場合のみ表示します。</string>
+    <string name="termux_terminal_view_preferences_title">ターミナル表示</string>
+    <string name="termux_terminal_view_preferences_summary">ターミナル表示の設定</string>
+    <string name="termux_terminal_view_view_header">表示</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_title">ターミナル余白の調整</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_off">ターミナル余白の調整を無効にします。</string>
+    <string name="termux_terminal_view_terminal_margin_adjustment_on">ソフトウェアキーボードが追加キーやターミナル表示を覆う問題の解決に役立つ場合があります。画面がちらつく場合は無効にしてください（デフォルト）。</string>
+</resources>
