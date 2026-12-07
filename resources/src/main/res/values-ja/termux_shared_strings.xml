@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="msg_directory_absolute_path">%1$sの絶対パス：「%2$s」</string>
+    <string name="error_app_not_installed_or_disabled_warning">アプリ%1$s（%2$s）がインストールされていないか、無効になっています。</string>
+    <string name="error_get_package_context_failed_title">アプリ情報を取得できません</string>
+    <string name="error_get_package_context_failed_message">パッケージ「%1$s」の情報を取得できませんでした。アプリが未インストールか、現在のアプリとAPK署名が異なる可能性があります。</string>
+    <string name="error_get_package_context_failed_help_url_message">詳細は%1$sを確認してください。</string>
+    <string name="error_get_component_state_failed">%1$s/%2$sの状態を取得できませんでした</string>
+    <string name="error_enable_component_failed">%1$s/%2$sを有効にできませんでした</string>
+    <string name="error_disable_component_failed">%1$s/%2$sを無効にできませんでした</string>
+    <string name="error_failed_to_request_permissions">権限の要求に失敗しました（要求コード%1$d）：%2$s</string>
+    <string name="error_attempted_to_ask_for_permissions_not_requested">アプリのマニフェストで要求されていない権限を要求しました：%1$s</string>
+    <string name="msg_requires_dump_and_package_usage_stats_permissions">`DUMP`と`PACKAGE_USAGE_STATS`権限が必要です</string>
+    <string name="title_report_text">レポートのテキスト</string>
+    <string name="msg_report_truncated">**レポートを省略しました**
+
+レポートが大きすぎてここには表示できません。メニュー（右上の3点）から「ファイルに保存」を選び、テキストエディタで開いてください。
+
+##
+
+</string>
+    <string name="title_share_with">共有先</string>
+    <string name="title_open_url_with">URLを開くアプリ</string>
+    <string name="msg_storage_permission_not_granted">ストレージ権限が許可されていません。</string>
+    <string name="msg_file_saved_successfully">%1$sを「%2$s」に保存しました</string>
+    <string name="msg_termux_app_required_by_app">%1$sがTermuxコマンドを実行するにはCode on the Goが必要です。</string>
+    <string name="error_termux_app_package_context_not_accessible">Code on the Goのアプリ情報にアクセスできません。</string>
+    <string name="action_share">共有</string>
+    <string name="action_save_to_file">ファイルに保存</string>
+    <string name="msg_storage_permission_granted_on_request">ユーザーの要求によりストレージ権限が許可されました</string>
+    <string name="msg_storage_permission_not_granted_on_request">ユーザーの要求によりストレージ権限が許可されませんでした</string>
+    <string name="log_level_title">ログレベル</string>
+    <string name="log_level_off">オフ</string>
+    <string name="log_level_normal">標準</string>
+    <string name="log_level_debug">デバッグ</string>
+    <string name="log_level_verbose">詳細</string>
+    <string name="log_level_unknown">不明</string>
+    <string name="log_level_value">Logcatのログレベルを「%1$s」に設定しました</string>
+</resources>
