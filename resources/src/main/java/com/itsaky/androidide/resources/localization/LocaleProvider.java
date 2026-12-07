@@ -46,6 +46,7 @@ public class LocaleProvider {
     putLocale(locales, keys, "fr", "FR"); // French
     putLocale(locales, keys, "hi", "IN"); // Hindi
     putLocale(locales, keys, "in", "ID"); // Indonesian
+    putLocale(locales, keys, "ja", null); // Japanese
     putLocale(locales, keys, "pt", "BR"); // Portuguese, Brazilian
     putLocale(locales, keys, "ro", "RO"); // Romanian
     putLocale(locales, keys, "ru", "RU"); // Russian
